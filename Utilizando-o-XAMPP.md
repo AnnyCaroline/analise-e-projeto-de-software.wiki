@@ -1,10 +1,8 @@
-# Ferramentas
-
-## Instalação
+# Instalação
 
 O XAMPP pode ser baixado através do seu site oficial: https://www.apachefriends.org/pt_br/download.html
 
-## Acessando o servidor
+# Acessando o servidor
 
 Para utilizá-lo, basta abrir o "XAMPP Control Panel", pesquisando pela barra de busca do Windows.
 
