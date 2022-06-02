@@ -33,7 +33,25 @@ Entretanto, não esperamos ver uma estrutura de pasta ao acessar uma URL, certo?
 
 ## Arquivos index.php
 
-`ToDo`
+Por padrão, a grande maioria dos servidores web está configurada para tratar arquivos chamados `index` como o padrão. Isto é, quando o usuário acessar uma pasta, o servidor automaticamente vai buscar se existe um arquivo `index` dentro dela e exibi-lo. 
+
+> O nome do arquivo é configurável, entretanto, é estremamente comum usarmos o nome `index`
+
+Para vermos o servidor usando o index automaticamente, basta renomearmos o arquivo `teste.php` para `index.php`:
+![image](https://user-images.githubusercontent.com/17753656/171543033-9efa0a3c-0309-4c06-b662-c1a49e45934b.png)
+
+## Hello World
+
+Finalmente, vamos exibir a mensagem `Hello World`. Para isso, abra o arquivo em um editor de código (VSCode, por exemplo) e use a função `echo` para exibir a mensagem:
+
+```{php}
+<?php
+    echo "Hello World";
+?>
+```
+
+![image](https://user-images.githubusercontent.com/17753656/171543229-11c6c5ee-2169-4bcd-8e7d-bba14f465673.png)
+
 
 
 
